@@ -1,5 +1,9 @@
 # CareFlow — Hospital Operations Management System
 
+[![CareFlow](https://raw.githubusercontent.com/ncharanaraj/ncharanaraj/main/CareFlow.png)](https://care-flow-zeta.vercel.app/)
+
+**Review the workflow** · Start with the appointment list, filter by patient and inspect a lab report. Use fictional records only. This demo uses JSON Server and client-side role checks.
+
 CareFlow is a role-based hospital operations management system built with React and TypeScript. It provides a centralized interface for managing patients, appointments, doctors, departments, staff, prescriptions, and laboratory reports.
 
 The project focuses on real-world frontend engineering practices such as role-based access control, workflow management, data integrity, reusable components, responsive design, form validation, state management, testing, and API integration.
